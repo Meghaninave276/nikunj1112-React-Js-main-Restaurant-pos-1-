@@ -1,0 +1,247 @@
+/* MenuItems.css */
+
+/* ---------- General Layout ---------- */
+.menu-wrapper {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: #fdf5d4; /* Pale Gold Background */
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #5c4a00; /* Deep Brown */
+}
+
+.menu-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #5c4a00; /* Deep Brown */
+  margin-bottom: 2rem;
+}
+
+/* ---------- Search and Actions ---------- */
+.menu-actions {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.menu-actions input[type="text"] {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #b7950b; /* Royal Gold */
+  border-radius: 8px;
+  outline: none;
+}
+
+.menu-actions input[type="text"]:focus {
+  border-color: #f7d774; /* Light Gold / Golden Glow */
+  box-shadow: 0 0 8px rgba(247, 215, 116, 0.5);
+}
+
+.menu-actions button {
+  background: #b7950b; /* Royal Gold */
+  color: #fff8e1; /* Soft Ivory White */
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.menu-actions button:hover {
+  background: #f7d774; /* Light Gold / Golden Glow */
+  color: #5c4a00; /* Deep Brown */
+}
+
+/* ---------- Add/Edit Form ---------- */
+.add-menu-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #fff8e1; /* Soft Ivory White */
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.add-menu-form input,
+.add-menu-form select {
+  padding: 0.5rem 0.8rem;
+  border: 2px solid #b7950b; /* Royal Gold */
+  border-radius: 6px;
+  outline: none;
+}
+
+.add-menu-form input:focus,
+.add-menu-form select:focus {
+  border-color: #f7d774; /* Light Gold */
+  box-shadow: 0 0 6px rgba(247, 215, 116, 0.4);
+}
+
+.add-menu-form label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: bold;
+  color: #5c4a00; /* Deep Brown */
+}
+
+.add-menu-form button {
+  grid-column: span 2;
+  background: #a7892a; /* Amber Shade */
+  color: #fff8e1;
+  font-weight: bold;
+}
+
+.add-menu-form button:hover {
+  background: #b7950b; /* Royal Gold */
+}
+
+/* ---------- Menu Sections ---------- */
+.menu-section {
+  margin-bottom: 2rem;
+}
+
+.menu-category {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #b7950b;
+  padding-bottom: 0.3rem;
+}
+
+.subcategory-block {
+  margin-bottom: 1rem;
+}
+
+.subcategory-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #5c4a00;
+}
+
+/* ---------- Menu Grid ---------- */
+/* ---------- Menu Grid ---------- */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 items per row */
+  gap: 1rem;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .menu-grid {
+    grid-template-columns: 1fr; /* 1 item per row on tablets/mobiles */
+  }
+}
+
+
+.inner-grid {
+  gap: 0.8rem;
+}
+
+/* ---------- Menu Card ---------- */
+.menu-card {
+  background: #fff8e1; /* Soft Ivory White */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.menu-img {
+  width: 100%;
+  height: 180px;
+  border-radius: 0%;
+
+  object-fit: cover;
+}
+
+.menu-info {
+  padding: 1rem;
+}
+
+.menu-info h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+  color: #5c4a00;
+}
+
+.menu-desc {
+  font-size: 0.95rem;
+  color: #444444; /* Dark Text Gray */
+  margin-bottom: 0.5rem;
+}
+
+.menu-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.price {
+  color: #b7950b;
+}
+
+.veg-dot,
+.non-veg-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.veg-dot {
+  background: #4CAF50; /* Green for veg */
+}
+
+.non-veg-dot {
+  background: #B20000; /* Red for non-veg */
+}
+
+/* ---------- Menu Card Actions ---------- */
+.menu-actions-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.menu-actions-buttons button {
+  flex: 1;
+  margin: 0 0.2rem;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #a7892a; /* Amber Shade */
+  color: #fff8e1;
+  transition: background 0.3s ease;
+}
+
+.menu-actions-buttons button:hover {
+  background: #b7950b; /* Royal Gold */
+}
+
+.border-top {
+  border-top: 1px solid #f7d774;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #5c4a00;
+}
